@@ -1,7 +1,7 @@
-import { useState } from 'react';
-import { FlatList, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import ItemCard from '@/components/ItemCard';
 import { Item } from '@/types';
+import { useState } from 'react';
+import { FlatList, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 
 const STARTER_ITEMS: Item[] = [
   { id: '1', title: 'Blue water bottle', place: 'Library, 2nd floor' },
