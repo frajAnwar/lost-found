@@ -27,6 +27,10 @@ export default function Index() {
     setTitle('');
     setPlace('');
   }
+  
+  function removeItem(id: string) {
+  setItems(items.filter((item) => item.id !== id));
+}
 
   return (
     <View style={styles.screen}>
@@ -55,7 +59,11 @@ export default function Index() {
       <FlatList
         data={items}
         keyExtractor={(item) => item.id}
-        renderItem={({ item }) => <ItemCard title={item.title} place={item.place} />}
+        renderItem={({ item }) => (
+          <Pressable onLongPress={() => removeItem(item.id)}>
+            <ItemCard title={item.title} place={item.place} />
+          </Pressable>
+        )}
         ItemSeparatorComponent={Separator}
         ListEmptyComponent={<Text>Nothing reported yet.</Text>}
       />
