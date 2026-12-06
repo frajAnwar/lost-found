@@ -29,3 +29,8 @@ It uses `useLocalSearchParams` to get the item's ID from the URL. Then `items.fi
 The card becomes faded (`opacity: 0.6`) and shows `✓ Claimed`. The number of items still waiting for their owner goes down by one.
 
 On an iPhone, the switch uses the normal iOS green toggle (`UISwitch`).
+
+### Q6. 
+/item/999 shows This item does not exist (anymore). and a Back to the list link.
+
+No confirmation dialog appears in the browser when clicking Remove this item, because Alert.alert only works on a phone/emulator.
